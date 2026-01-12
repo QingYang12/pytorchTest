@@ -13,3 +13,6 @@ pytorchTest
 - saveLoadModel10.py   保存和加载模型
 - saveLoadModel11.py   保存和加载模型2
 
+教程
+- 菜鸟教程： https://www.runoob.com/pytorch/pytorch-intro.html
+- 官网：   https://pytorch.org/
